@@ -1,0 +1,144 @@
+# Paranormal-investigation-
+Paranormal investigation team solve the issue of paranormal activity on your place 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharashtra Paranormal - Official Investigation Team</title>
+    <style>
+        body {
+            background: #000;
+            color: #8b0000;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Blood Splatter Background */
+        .blood-top {
+            position: fixed; top: 0; left: 0; width: 100%; height: 200px;
+            background: url('https://www.pngarts.com/files/3/Blood-Splatter-PNG-Transparent-Image.png') no-repeat top;
+            background-size: contain; pointer-events: none; z-index: 1000; opacity: 0.5;
+        }
+
+        /* Floating Ghost Animation */
+        #ghost {
+            position: fixed; width: 150px; opacity: 0.2; pointer-events: none;
+            z-index: 999; animation: floatGhost 20s infinite linear;
+        }
+        @keyframes floatGhost {
+            0% { top: 10%; left: -10%; }
+            50% { top: 80%; left: 40%; opacity: 0.4; transform: scale(1.3); }
+            100% { top: 20%; left: 110%; }
+        }
+
+        .container { 
+            width: 90%; max-width: 800px; margin: 40px auto; padding: 20px; 
+            background: rgba(10, 0, 0, 0.95); border: 1px solid #4a0000;
+            box-shadow: 0 0 50px #2a0000;
+        }
+
+        /* --- OFFICIAL ID CARD SECTION --- */
+        .id-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            border: 2px solid #8b0000;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .id-photo {
+            width: 100px; height: 100px;
+            border: 2px solid #ff0000;
+            background: url('https://cdn-icons-png.flaticon.com/512/149/149071.png') center/cover;
+            margin-right: 20px;
+        }
+        .id-details h3 { margin: 0; color: #ff0000; font-size: 1.5rem; }
+        .id-details p { margin: 5px 0; font-size: 0.9rem; color: #ccc; }
+        .seal {
+            position: absolute; right: 10px; bottom: 10px;
+            width: 80px; opacity: 0.6; transform: rotate(-15deg);
+        }
+
+        /* Form & Grid */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px; }
+        .card { border: 1px solid #300; padding: 15px; background: #050505; }
+        
+        .contact-btn {
+            display: block; width: 100%; padding: 15px; background: #8b0000;
+            color: #fff; text-align: center; text-decoration: none; font-weight: bold;
+            margin-top: 10px; border: 1px solid #ff0000;
+        }
+        .contact-btn:hover { background: #ff0000; box-shadow: 0 0 20px #ff0000; }
+
+        input, textarea {
+            width: 100%; padding: 10px; margin: 10px 0;
+            background: #000; border: 1px solid #444; color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blood-top"></div>
+    <img src="https://www.pngarts.com/files/12/Scary-Ghost-PNG-Photo.png" id="ghost" alt="Ghost">
+
+    <audio id="horrorMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <h1 style="text-align: center; color: #ff0000; letter-spacing: 3px;">MAHARASHTRA PARANORMAL</h1>
+        <p style="text-align: center; color: #555;">Official Research & Investigation Division</p>
+
+        <div class="id-card">
+            <div class="id-photo"></div>
+            <div class="id-details">
+                <p style="color: #ff0000; font-size: 0.7rem; font-weight: bold;">CHIEF INVESTIGATOR</p>
+                <h3>Ratnadeep Motghare</h3>
+                <p>ID: MPR-IND-7499</p>
+                <p>Status: <span style="color: #0f0;">ACTIVE</span></p>
+            </div>
+            <img src="https://www.pngall.com/wp-content/uploads/2016/06/Approved-Stamp-PNG-Image.png" class="seal">
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h4 style="color: #ff0000;">HAUNTED ARCHIVES</h4>
+                <ul style="font-size: 0.8rem; padding-left: 15px;">
+                    <li>Shaniwarwada (Pune)</li>
+                    <li>D'Souza Chawl (Mumbai)</li>
+                    <li>Grand Paradi Towers</li>
+                    <li>Ramoji Border</li>
+                    <li>Dow Hill (MH Ext.)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h4 style="color: #ff0000;">CONTACT INFO</h4>
+                <p style="font-size: 0.8rem;">Call: 9552962779<br>
+                Email: ratnadeepmotghare74@gmail.com</p>
+                <a href="https://wa.me/917499729145" class="contact-btn" style="padding: 5px; font-size: 0.7rem;">WHATSAPP NOW</a>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; border: 1px solid #8b0000; padding: 20px;">
+            <h3 style="text-align: center;">REPORT PARANORMAL ACTIVITY</h3>
+            <form action="mailto:ratnadeepmotghare74@gmail.com" method="post" enctype="text/plain">
+                <input type="text" placeholder="Your Name" required>
+                <input type="text" placeholder="Incident Location" required>
+                <textarea rows="4" placeholder="Describe what you saw/heard..."></textarea>
+                <button type="submit" class="contact-btn">SUBMIT TO TEAM</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        window.onclick = function() {
+            document.getElementById('horrorMusic').play();
+        }
+    </script>
+</body>
+</html>
